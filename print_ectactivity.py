@@ -1,0 +1,5 @@
+print(56)
+print("jayden")
+print("Hello jayden wwelcome to the first class of codingal")
+print("grade 8")
+print("jayden this \n is your first class of python")
